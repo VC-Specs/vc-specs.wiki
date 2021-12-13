@@ -4,7 +4,7 @@
 
 Schemas in this repo are for verifiable credentials in skilling and education domains mostly (we may work on some adjacencies as well). These implementations fully leverages [W3C VC specs](https://www.w3.org/TR/vc-data-model/) and whenever possible reuses or derives from globally available schemas. Given India's large and diverse needs, these are adapted for that purpose to provide clarity to implementers. These specifications are part of [Sunbird] (https://sunbird.org/) OSS projects maintained by many organizations that are part of [Sunbird Community](https://sunbird.org/community).
 
-## Verifiable Credentials for Skilling and Education Ecosystem
+## VCs for Skilling and Education Ecosystem
 
 The academic and skilling ecosystem is a complex arena with a number of frictions preventing an optimal supply and demand equilibrium, resulting in the inability to access learning and job opportunities. These frictions include low trust, information asymmetry, low ability to compare, costly verification procedures, and portability amongst many others. In the jobs and skills arena, individuals face great difficulties in showcasing their skills and exchanging credentials in a trusted manner. Currently prospective employers or job matching platforms cannot easily digitally review a large batch of candidates’ certificates at scale without the physical presence of the candidates. In addition, authenticity of any of the certificates issued within the skills ecosystem is not verifiable giving rise to fake certificates and fraud.
 
