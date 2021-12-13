@@ -18,9 +18,9 @@ The academic and skilling ecosystem is a complex arena with a number of friction
 
 Currently, except for a few implementations, most academic and skill certificates are paper-based and are not digitally verifiable. In contrast, digital credentials are freely portable and easily verifiable at scale and speed by employers and job matching platforms, whilst continuing to allow print and other visual forms for human consumption. The standard enables an individual to easily transfer credentials in a trusted manner anywhere and thereby open up possibilities for applying to remote jobs. Given India’s successful Digilocker implementation, it is time for the skilling ecosystem to ensure all certificates/credentials are issued digitally still allowing printability and inclusive usage.
 
-### *All schemas in this repo is meant to be for VC implementations based on internationally acceptable [W3C VC specifications](https://www.w3.org/TR/vc-data-model/). Also see [W3C VC implementation guide](https://w3c.github.io/vc-imp-guide/)* 
+****All schemas in this repo is meant to be for VC implementations based on internationally acceptable [W3C VC specifications](https://www.w3.org/TR/vc-data-model/). Also see [W3C VC implementation guide](https://w3c.github.io/vc-imp-guide/)**** 
 
-### Issuers who are interested in adopting W3C VC specs and schemas in this repo can leverage the low code open source framework, Sunbird RC, for rapidly building credential issuance and management. See [Sunbird RC homepage](https://sunbirdrc.dev/) for details.
+***Issuers who are interested in adopting W3C VC specs and schemas in this repo can leverage the low code open source framework, Sunbird RC, for rapidly building credential issuance and management. See [Sunbird RC homepage](https://sunbirdrc.dev/) for details.***
 
 
 
